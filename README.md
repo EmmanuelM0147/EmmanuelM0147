@@ -4,11 +4,6 @@
 ## About Me
 Software Engineer specialized in AI & Data systems with experience building production fintech APIs and LLM-powered systems including RAG pipelines, and agent workflows. I lead an engineering organization building full-stack products across diverse domains: Backend APIs, Mobile apps, and cloud platforms. I manage the complete engineering lifecycle, architectural reviews and specifications, quarterly budget management, performance management, code reviews, and strategic planning with C-level executives on pricing, cost optimization, and portfolio evolution. I still write code regularly. I have frequently switched between technologies, becoming proficient in TypeScript, Python, NodeJS, NestJS, PostgreSQL, React, and other related ecosystems. My current target area of expertise is around Amazon Web Services, AI/ML integration and cloud native architectures.
 
-## What I do well
-- **Backend & fintech systems:** high-concurrency APIs, ledgers, transactional workflows.
-- **Production engineering:** Docker, AWS, CI/CD with GitHub Actions, testing with Pytest.
-- **Applied AI:** RAG pipelines, agentic apps with LangChain/LangGraph, vector search with Qdrant/Pinecone.
-
 ## Let's connect on social media:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/okeowoemmanuelm) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Trippie_1800) 
 
