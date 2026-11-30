@@ -5,8 +5,7 @@
 Software Engineer specialized in AI & Data systems with experience building production fintech APIs and LLM-powered systems including RAG pipelines, and agent workflows. I lead an engineering organization building full-stack products across diverse domains: Backend APIs, Mobile apps, and cloud platforms. I manage the complete engineering lifecycle, architectural reviews and specifications, quarterly budget management, performance management, code reviews, and strategic planning with C-level executives on pricing, cost optimization, and portfolio evolution. I still write code regularly. I have frequently switched between technologies, becoming proficient in TypeScript, Python, NodeJS, NestJS, PostgreSQL, React, and other related ecosystems. My current target area of expertise is around Amazon Web Services, AI/ML integration and cloud native architectures.
 
 ## Let's connect on social media:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/okeowoemmanuelm) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Trippie_1800) 
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/okeowoemmanuelm)
 #  Tech Stack/Tools:
 
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
